@@ -1,0 +1,9 @@
+BASE TÉCNICA Y LICENCIA
+======================
+
+La base técnica se obtiene del repositorio público https://github.com/jakjus/jjrs.
+El proyecto fuente declara licencia MIT. Durante la instalación se conserva el archivo
+LICENSE original y este aviso de procedencia. La identidad visual, el nombre de sala,
+el logotipo central, la configuración 4 contra 4 y los mensajes visibles se personalizan
+para HAXUY. Los avisos legales se mantienen en la documentación del proyecto y no se
+publican como mensajes dentro del partido.

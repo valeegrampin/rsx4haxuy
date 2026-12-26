@@ -1,0 +1,8 @@
+LOGOTIPO CENTRAL HAXUY
+======================
+
+El instalador añade los trazos de HAXUY al estadio principal rs5.hbs.
+Las letras se construyen con segmentos visibles y vértices decorativos alrededor de
+las coordenadas centrales. Tanto las máscaras de colisión de los vértices como las de
+los segmentos quedan vacías ([]), por lo que el diseño no bloquea a jugadores ni pelota.
+El logotipo utiliza un verde claro discreto y queda dentro del círculo de saque.

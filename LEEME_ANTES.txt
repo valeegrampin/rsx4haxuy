@@ -1,0 +1,50 @@
+HAXUY | REAL SOCCER X4 — INSTALADOR
+===================================
+
+Esta versión agrega el logotipo HAXUY en el círculo central y traduce al español los
+mensajes, avisos y comandos que se muestran a los jugadores.
+
+REQUISITOS
+----------
+- Windows 10 u 11.
+- Node.js y npm (se recomienda Node.js 18 LTS o superior).
+- Conexión a Internet durante la instalación.
+- Token de HaxBall Headless (opcional; se puede dejar vacío para usar el captcha).
+
+INSTALACIÓN
+-----------
+1. Descomprimí este ZIP en una carpeta.
+2. Clic derecho sobre Instalar_HAXUY_X4.ps1 y elegí Ejecutar con PowerShell.
+   Si Windows lo bloquea, abrí PowerShell en esa carpeta y ejecutá:
+   powershell -ExecutionPolicy Bypass -File .\Instalar_HAXUY_X4.ps1
+3. Pegá tu token de HaxBall Headless. Enter permite continuar con el captcha.
+4. Al terminar, entrá en la carpeta HAXUY_Real_Soccer_X4.
+5. Ejecutá INICIAR_HAXUY_X4.bat.
+
+PERSONALIZACIÓN
+---------------
+- Nombre de la sala: HAXUY | REAL SOCCER X4.
+- Equipos de 4 jugadores.
+- Pelota de radio 9,8.
+- Texto HAXUY dentro del círculo central. Las líneas que forman las letras no tienen colisión.
+- Avisos automáticos, faltas, tarjetas, fuera de juego, selección de equipos y comandos en español.
+- Se conservan las barreras especiales de saque del mapa original.
+
+COMANDOS
+--------
+!ayuda, !ausente, !volver, !sorteo, !cancha, !admin y !version.
+
+ADMINISTRACIÓN
+--------------
+La contraseña aparece en la consola cuando se crea la sala. En el chat escribí:
+!admin TU_CONTRASEÑA
+
+CLAVE DE JUGADOR
+----------------
+Cada jugador debe configurarla desde https://www.haxball.com/playerauth.
+
+LICENCIA Y AUTORÍA
+-----------------
+El instalador descarga el proyecto base y conserva su archivo LICENSE y la atribución
+legal correspondiente dentro de la carpeta instalada. Esa atribución no se muestra como
+marca en la sala ni en los mensajes del juego.
